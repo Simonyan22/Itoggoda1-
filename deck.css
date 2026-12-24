@@ -1,0 +1,258 @@
+:root { --ink:#14110f; --cream:#f7f1e3; --lime:#c9ff3b; --pink:#ffb2e4; --orange:#ff6038; --blue:#2a36f5; }
+body { font-family:'Golos Text', Arial, sans-serif; }
+
+/* Фоны слайдов */
+.on-blue { background:var(--blue); color:var(--cream); }
+.on-ink { background:var(--ink); color:var(--cream); }
+.on-lime { background:var(--lime); color:var(--ink); }
+.on-pink { background:var(--pink); color:var(--ink); }
+.on-orange { background:var(--orange); color:var(--ink); }
+.on-cream { background:var(--cream); color:var(--ink); }
+
+/* Плашка-рубрика */
+.pill { position:absolute; left:128px; top:104px; padding:12px 30px; border-radius:31px; font-size:28px; line-height:38px; font-weight:600; white-space:nowrap; background:var(--ink); color:var(--cream); }
+.on-blue .pill, .on-ink .pill { background:var(--lime); color:var(--ink); }
+
+/* Заголовки и текст */
+.title { position:absolute; left:128px; top:212px; width:1664px; font-family:'Unbounded', Verdana, sans-serif; font-size:80px; line-height:88px; font-weight:800; letter-spacing:-0.8px; }
+.disp { position:absolute; font-family:'Unbounded', Verdana, sans-serif; font-weight:800; letter-spacing:-0.01em; }
+.huge { position:absolute; font-family:'Unbounded', Verdana, sans-serif; font-weight:900; font-size:340px; line-height:340px; letter-spacing:-6.8px; white-space:nowrap; }
+.sub { position:absolute; font-family:'Unbounded', Verdana, sans-serif; font-weight:800; font-size:52px; line-height:62px; letter-spacing:-0.3px; }
+.text { position:absolute; font-size:36px; line-height:48.6px; }
+.note { position:absolute; font-size:28px; line-height:38px; }
+
+/* Карточки */
+.card { position:absolute; box-sizing:border-box; padding:44px 48px 32px; border-radius:48px; }
+.card h3 { font-family:'Unbounded', Verdana, sans-serif; font-size:40px; line-height:48px; font-weight:800; letter-spacing:-1.4px; }
+.card p { margin-top:15px; font-size:36px; line-height:48.6px; }
+.card.small p { font-size:32px; line-height:43.2px; }
+.c-blue { background:var(--blue); color:var(--cream); }
+.c-ink { background:var(--ink); color:var(--cream); }
+.c-lime { background:var(--lime); color:var(--ink); }
+.c-pink { background:var(--pink); color:var(--ink); }
+.c-orange { background:var(--orange); color:var(--ink); }
+.c-cream { background:var(--cream); color:var(--ink); }
+
+/* Обложка */
+.cover-title { position:absolute; left:128px; top:127px; width:940px; font-family:'Unbounded', Verdana, sans-serif; font-size:120px; line-height:132px; font-weight:800; letter-spacing:-1.2px; white-space:nowrap; }
+.cover-year { position:absolute; left:112px; top:330px; width:1760px; font-family:'Unbounded', Verdana, sans-serif; font-size:500px; line-height:500px; font-weight:900; letter-spacing:-24px; white-space:nowrap; }
+.cover-sub { position:absolute; left:128px; top:884px; width:1500px; font-size:44px; line-height:58px; font-weight:600; }
+
+/* Разминка */
+.quiz { position:absolute; top:350px; height:500px; box-sizing:border-box; padding:33px 40px 40px; border-radius:48px; display:flex; flex-direction:column; justify-content:space-between; }
+.quiz h3 { font-size:40px; line-height:50px; font-weight:600; }
+.quiz .opts { display:flex; flex-direction:column; gap:12px; }
+.quiz .opts p { padding:13px 28px; border-radius:28px; background:var(--ink); color:var(--cream); font-family:'Unbounded', Verdana, sans-serif; font-size:40px; line-height:50px; font-weight:800; letter-spacing:-0.8px; }
+
+/* Цифры */
+.stat { position:absolute; box-sizing:border-box; width:820px; height:280px; padding:35px 48px 32px; border-radius:48px; }
+.stat .num { font-family:'Unbounded', Verdana, sans-serif; font-size:128px; line-height:140px; font-weight:800; }
+.stat .cap { margin-top:12px; font-size:36px; line-height:48.6px; }
+
+/* Плейлист */
+.track { position:absolute; left:800px; width:992px; box-sizing:border-box; border-top:3px solid #14110f; padding-top:16px; display:grid; grid-template-columns:96px 540px 1fr; align-items:center; }
+.track .n { font-family:'Unbounded', Verdana, sans-serif; font-size:36px; line-height:44px; font-weight:800; letter-spacing:-0.8px; }
+.track h3 { font-size:36px; line-height:45px; font-weight:600; }
+.track .d { font-size:28px; line-height:37px; }
+.track .when { font-size:28px; line-height:37px; text-align:right; white-space:nowrap; }
+
+/* Приложение */
+.phone { position:absolute; left:1212px; top:96px; width:580px; height:856px; box-sizing:border-box; padding:40px 40px 44px; border-radius:76px; background:var(--ink); color:var(--cream); display:flex; flex-direction:column; justify-content:space-between; }
+.phone .head { font-size:32px; line-height:42px; font-weight:600; text-align:center; }
+.phone .item { box-sizing:border-box; padding:14px 30px 15px; border-radius:28px; color:var(--ink); font-size:34px; line-height:46px; font-weight:600; }
+
+/* Нагрузка */
+.bar-name { position:absolute; left:128px; width:330px; font-family:'Unbounded', Verdana, sans-serif; font-size:44px; line-height:54px; font-weight:800; letter-spacing:-0.8px; }
+.bar { position:absolute; left:470px; height:76px; border-radius:24px; background:var(--ink); }
+.bar-num { position:absolute; width:240px; font-family:'Unbounded', Verdana, sans-serif; font-size:44px; line-height:54px; font-weight:800; letter-spacing:-0.8px; white-space:nowrap; }
+
+/* Голосование */
+.option { position:absolute; left:128px; width:1664px; height:97px; box-sizing:border-box; padding:0 44px; border-radius:48px; display:flex; align-items:center; }
+.option .n { width:96px; font-family:'Unbounded', Verdana, sans-serif; font-size:44px; line-height:54px; font-weight:800; letter-spacing:-0.8px; }
+.option .q { font-size:38px; line-height:50px; font-weight:600; }
+
+/* Финал */
+.deed { position:absolute; height:220px; box-sizing:border-box; padding:37px 40px 32px; border-radius:48px; }
+.deed .verb { font-size:28px; line-height:38px; }
+.deed h3 { margin-top:18px; font-family:'Unbounded', Verdana, sans-serif; font-size:40px; line-height:52px; font-weight:800; letter-spacing:-1.4px; }
+
+/* Книга: обложка открывается, страницы листаются, книга закрывается */
+.book-cover { animation:book-cover 4.4s ease-in-out both; }
+.book-inside { opacity:0; animation:book-inside 4.4s ease-in-out; }
+.leaf-a { animation:leaf-a 4.4s linear both; }
+@keyframes leaf-a {
+  0%, 21.6% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  28%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-b { animation:leaf-b 4.4s linear both; }
+@keyframes leaf-b {
+  0%, 24.9% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  31.2%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-c { animation:leaf-c 4.4s linear both; }
+@keyframes leaf-c {
+  0%, 28.2% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  34.5%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-d { animation:leaf-d 4.4s linear both; }
+@keyframes leaf-d {
+  0%, 31.5% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  37.8%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-e { animation:leaf-e 4.4s linear both; }
+@keyframes leaf-e {
+  0%, 34.8% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  41.1%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-f { animation:leaf-f 4.4s linear both; }
+@keyframes leaf-f {
+  0%, 38.1% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  44.4%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-g { animation:leaf-g 4.4s linear both; }
+@keyframes leaf-g {
+  0%, 41.4% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  47.7%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-h { animation:leaf-h 4.4s linear both; }
+@keyframes leaf-h {
+  0%, 44.7% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  51%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-i { animation:leaf-i 4.4s linear both; }
+@keyframes leaf-i {
+  0%, 48% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  54.3%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-j { animation:leaf-j 4.4s linear both; }
+@keyframes leaf-j {
+  0%, 51.2% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  57.6%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-k { animation:leaf-k 4.4s linear both; }
+@keyframes leaf-k {
+  0%, 54.5% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  60.9%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-l { animation:leaf-l 4.4s linear both; }
+@keyframes leaf-l {
+  0%, 57.8% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  64.2%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.leaf-m { animation:leaf-m 4.4s linear both; }
+@keyframes leaf-m {
+  0%, 61.1% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  67.5%, 100% { transform:translate(-240px, -33.7px) scaleX(0) skewY(-8deg); }
+}
+.turned-a { opacity:0; animation:turned-a 4.4s linear; }
+@keyframes turned-a {
+  0%, 27.3% { opacity:1; transform:translate(79px, 0px) scaleX(0) skewY(0deg); }
+  30.9%, 71% { opacity:1; transform:translate(0px, -15.4px) scaleX(1) skewY(11deg); }
+  79%, 100% { opacity:1; transform:translate(79px, 0px) scaleX(0) skewY(0deg); }
+}
+.turned-b { opacity:0; animation:turned-b 4.4s linear; }
+@keyframes turned-b {
+  0%, 33.9% { opacity:1; transform:translate(76px, 0px) scaleX(0) skewY(0deg); }
+  37.5%, 71% { opacity:1; transform:translate(0px, -14.8px) scaleX(1) skewY(11deg); }
+  79%, 100% { opacity:1; transform:translate(76px, 0px) scaleX(0) skewY(0deg); }
+}
+.turned-c { opacity:0; animation:turned-c 4.4s linear; }
+@keyframes turned-c {
+  0%, 40.5% { opacity:1; transform:translate(73px, 0px) scaleX(0) skewY(0deg); }
+  44.1%, 71% { opacity:1; transform:translate(0px, -14.2px) scaleX(1) skewY(11deg); }
+  79%, 100% { opacity:1; transform:translate(73px, 0px) scaleX(0) skewY(0deg); }
+}
+.turned-d { opacity:0; animation:turned-d 4.4s linear; }
+@keyframes turned-d {
+  0%, 47% { opacity:1; transform:translate(70px, 0px) scaleX(0) skewY(0deg); }
+  50.7%, 71% { opacity:1; transform:translate(0px, -13.6px) scaleX(1) skewY(11deg); }
+  79%, 100% { opacity:1; transform:translate(70px, 0px) scaleX(0) skewY(0deg); }
+}
+.turned-e { opacity:0; animation:turned-e 4.4s linear; }
+@keyframes turned-e {
+  0%, 53.6% { opacity:1; transform:translate(67px, 0px) scaleX(0) skewY(0deg); }
+  57.3%, 71% { opacity:1; transform:translate(0px, -13px) scaleX(1) skewY(11deg); }
+  79%, 100% { opacity:1; transform:translate(67px, 0px) scaleX(0) skewY(0deg); }
+}
+.turned-f { opacity:0; animation:turned-f 4.4s linear; }
+@keyframes turned-f {
+  0%, 60.2% { opacity:1; transform:translate(64px, 0px) scaleX(0) skewY(0deg); }
+  63.9%, 71% { opacity:1; transform:translate(0px, -12.4px) scaleX(1) skewY(11deg); }
+  79%, 100% { opacity:1; transform:translate(64px, 0px) scaleX(0) skewY(0deg); }
+}
+
+@keyframes book-cover {
+  0%, 9% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  24%, 78% { transform:translate(-280px, -29.4px) scaleX(0) skewY(-6deg); }
+  95%, 100% { transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+}
+@keyframes book-inside {
+  0%, 23% { opacity:1; transform:translate(56px, 0px) scaleX(0) skewY(0deg); }
+  34%, 70% { opacity:1; transform:translate(0px, -14px) scaleX(1) skewY(14deg); }
+  79%, 100% { opacity:1; transform:translate(56px, 0px) scaleX(0) skewY(0deg); }
+}
+
+/* Новогодние шары: поворачиваются и сменяют друг друга */
+.toy { position:absolute; left:750px; top:410px; width:420px; height:488px; opacity:0; }
+.toy .toy-name { position:absolute; left:10px; top:232px; width:400px; margin:0; text-align:center; font-family:'Unbounded', Verdana, sans-serif; font-size:36px; line-height:46px; font-weight:800; letter-spacing:-0.8px; color:var(--ink); }
+.toy-a { animation:toy-a 11s ease-in-out infinite; }
+.toy-b { animation:toy-b 11s ease-in-out infinite; }
+.toy-c { animation:toy-c 11s ease-in-out infinite; }
+.toy-d { animation:toy-d 11s ease-in-out infinite; }
+.toy-e { animation:toy-e 11s ease-in-out infinite; }
+.toy-still { animation:toy-still 11s linear infinite; }
+@keyframes toy-a {
+  0%, 16.6% { opacity:1; transform:scaleX(1); }
+  20%, 96.6% { opacity:1; transform:scaleX(0); }
+  100% { opacity:1; transform:scaleX(1); }
+}
+@keyframes toy-d {
+  0%, 20% { opacity:1; transform:scaleX(0); }
+  23.4%, 36.6% { opacity:1; transform:scaleX(1); }
+  40%, 100% { opacity:1; transform:scaleX(0); }
+}
+@keyframes toy-b {
+  0%, 40% { opacity:1; transform:scaleX(0); }
+  43.4%, 56.6% { opacity:1; transform:scaleX(1); }
+  60%, 100% { opacity:1; transform:scaleX(0); }
+}
+@keyframes toy-c {
+  0%, 60% { opacity:1; transform:scaleX(0); }
+  63.4%, 76.6% { opacity:1; transform:scaleX(1); }
+  80%, 100% { opacity:1; transform:scaleX(0); }
+}
+@keyframes toy-e {
+  0%, 80% { opacity:1; transform:scaleX(0); }
+  83.4%, 93.2% { opacity:1; transform:scaleX(1); }
+  96.6%, 100% { opacity:1; transform:scaleX(0); }
+}
+@keyframes toy-still {
+  0%, 100% { opacity:0; }
+}
+
+/* Книга с подписью: обложка открывается, на странице пишется текст */
+.gift-cover { opacity:0; animation:gift-cover 0.75s ease-in-out; }
+.gift-inside { animation:gift-inside 0.9s ease-out both; }
+@keyframes gift-cover {
+  0%, 25% { opacity:1; transform:translate(0px, 0px) scaleX(1) skewY(0deg); }
+  100% { opacity:1; transform:translate(-280px, -29.4px) scaleX(0) skewY(-6deg); }
+}
+@keyframes gift-inside {
+  0%, 80% { transform:translate(56px, 0px) scaleX(0); }
+  100% { transform:translate(0px, 0px) scaleX(1); }
+}
+
+/* Слайд 13: цифры докручиваются от 5 до 15 и остаются на 15 */
+.num13 { animation:num13 3.4s linear; }
+.roll13 { position:absolute; left:116px; top:428.8px; width:480px; height:340px; overflow:hidden; pointer-events:none; opacity:0; animation:roll13 3.4s linear; }
+.roll13-strip { left:0px; top:0px; width:480px; margin:0; color:#ffffff; transform:translate(0px, -3400px); animation:roll13-strip 3.4s linear; }
+@keyframes num13 {
+  0%, 100% { opacity:0; }
+}
+@keyframes roll13 {
+  0%, 100% { opacity:1; }
+}
+@keyframes roll13-strip {
+  0%, 43.5% { transform:translate(0px, 0px); }
+  89.4%, 100% { transform:translate(0px, -3400px); }
+}
