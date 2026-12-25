@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <title>Итоги года 2026: сайт</title>
-<meta name="claude:search" content="Сайт с итогами 2026 года команды дизайна рекламных продуктов: 27 экранов 1920×1080, по одному за раз, с кнопками «Дальше» и «Назад» и полем для имени после обложки, на меньшем экране уменьшаются целиком и пропорционально, с анимацией и меню для перехода между ними. Яркие цветные фоны, крупные заголовки. Сделан из презентации.">
+<meta name="claude:search" content="Сайт с итогами 2026 года команды дизайна рекламных продуктов: 23 экрана 1920×1080, по одному за раз, с кнопками «Дальше» и «Назад» и полем для имени после обложки, на меньшем экране уменьшаются целиком и пропорционально, с анимацией и меню для перехода между ними. Яркие цветные фоны, крупные заголовки. Сделан из презентации.">
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Unbounded:wght@200..900&family=Caveat:wght@700&display=swap">
 <link rel="stylesheet" href="deck.css">
@@ -34,6 +34,12 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 @keyframes wish-in { from { opacity:0; transform:translateY(60px); } }
 @keyframes wish-pop { from { opacity:0; transform:translateY(120px) scale(.3) rotate(-14deg); } }
 @keyframes lamp { 50% { opacity:.3; } }
+/* Сколько мы взяли в работу */
+.task { position:absolute; box-sizing:border-box; padding:0 48px; border-radius:48px; }
+.task .num { position:absolute; top:36px; font-family:'Unbounded', Verdana, sans-serif; font-size:112px; line-height:120px; font-weight:800; white-space:nowrap; }
+.task .cap { position:absolute; bottom:44px; font-size:36px; line-height:48px; white-space:nowrap; }
+.task.big .num { top:36px; font-size:184px; line-height:192px; }
+.task.big .cap { bottom:34px; font-size:40px; }
 /* Отправка книги в конверте */
 #book-note { overflow:visible; }
 .parcel, .book, .env { position:absolute; left:0; top:0; width:1920px; height:1080px; }
@@ -109,17 +115,17 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 <p class="note" style="left:128px;top:910px;width:1664px">* Ещё блогерам и издателям</p>
 </section>
 </div>
-<div class="page on-lime">
-<section id="numbers" class="on-lime" lang="ru">
-<p class="pill">Год в цифрах</p>
-<h2 class="title" style="width:1080px">Что мы успели</h2>
-<div class="stat c-ink" style="left:128px;top:350px"><p class="num">6</p><p class="cap">главных больших релизов Продвижения</p></div>
-<div class="stat c-blue" style="left:972px;top:350px"><p class="num">8</p><p class="cap">новинок в приложении</p></div>
-<div class="stat c-orange" style="left:128px;top:654px"><p class="num">+15</p><p class="cap">п.п. к NPS</p></div>
-<div class="stat c-pink" style="left:972px;top:654px"><p class="num">100%</p><p class="cap">новых фич собираем на RITM</p></div>
-<svg aria-hidden="true" width="168.5" height="168.5" viewBox="-4 -4 108 108" style="position:absolute;left:1255.8px;top:105.8px"><circle cx="50" cy="50" r="50" fill="#ff6038"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
-<svg aria-hidden="true" width="168.5" height="168.5" viewBox="-4 -4 108 108" style="position:absolute;left:1438.8px;top:105.8px"><rect width="100" height="100" rx="15" fill="#ffb2e4"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
-<svg aria-hidden="true" width="168.5" height="168.5" viewBox="-4 -4 108 108" style="position:absolute;left:1621.8px;top:105.8px"><path d="M50 -4 L60.9 9.4 L77 3.2 L79.7 20.3 L96.8 23 L90.6 39.1 L104 50 L90.6 60.9 L96.8 77 L79.7 79.7 L77 96.8 L60.9 90.6 L50 104 L39.1 90.6 L23 96.8 L20.3 79.7 L3.2 77 L9.4 60.9 L-4 50 L9.4 39.1 L3.2 23 L20.3 20.3 L23 3.2 L39.1 9.4 Z" fill="#f7f1e3"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
+<div class="page on-cream">
+<section id="numbers" class="on-cream" lang="ru">
+<p class="pill">Задачи года</p>
+<h2 class="title" style="width:1330px;font-size:71px;white-space:nowrap">Сколько мы взяли в работу</h2>
+<div class="task big c-blue" style="left:128px;top:340px;width:820px;height:326px"><p class="num">328</p><p class="cap">новых задач за год</p></div>
+<div class="task big c-lime" style="left:972px;top:340px;width:820px;height:326px"><p class="num">≈55</p><p class="cap">задач на каждого дизайнера</p></div>
+<div class="task c-orange" style="left:128px;top:690px;width:538px;height:262px"><p class="num">≈27</p><p class="cap">новых задач в месяц</p></div>
+<div class="task c-pink" style="left:691px;top:690px;width:538px;height:262px"><p class="num">≈7</p><p class="cap">новых задач в неделю</p></div>
+<div class="task c-ink" style="left:1254px;top:690px;width:538px;height:262px"><p class="num">36</p><p class="cap">в рекордном апреле</p></div>
+<svg aria-hidden="true" width="142.6" height="142.6" viewBox="-4 -4 108 108" style="position:absolute;left:1484px;top:112.7px"><rect width="100" height="100" rx="15" fill="#ff6038"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><circle cx="50" cy="67.5" r="7" fill="#14110f"/></svg>
+<svg aria-hidden="true" width="142.6" height="142.6" viewBox="-4 -4 108 108" style="position:absolute;left:1640px;top:112.7px"><circle cx="50" cy="50" r="50" fill="#2a36f5"/><circle cx="35" cy="45" r="5.5" fill="#f7f1e3"/><circle cx="65" cy="45" r="5.5" fill="#f7f1e3"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#f7f1e3" stroke-width="4.5" stroke-linecap="round"/></svg>
 </section>
 </div>
 <div class="page on-orange">
@@ -176,16 +182,6 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 <div class="track" style="top:751px;height:121px;padding-bottom:16px"><p class="n">6</p><div><h3>Массовые операции</h3><p class="d">Теперь асинхронные</p></div><p class="when">декабрь</p></div>
 </section>
 </div>
-<div class="page on-orange">
-<section id="formula" class="on-orange" lang="ru">
-<p class="pill">Формула года</p>
-<h2 class="disp" style="left:118px;top:309.2px;width:1680px;font-size:254px;line-height:254px;font-weight:900;white-space:nowrap;letter-spacing:-5px">1 РК = 1 НМ</h2>
-<p class="sub" style="left:128px;top:641.4px;width:1150px;">Одна кампания &nbsp;— &nbsp;один товар</p>
-<p class="text" style="left:128px;top:799.1px;width:1080px;">Летом мы упростили правило Продвижения и запустили предсобранные кампании за бонусы.</p>
-<svg aria-hidden="true" width="216" height="216" viewBox="-4 -4 108 108" style="position:absolute;left:1337px;top:687px"><rect width="100" height="100" rx="15" fill="#14110f"/><circle cx="35" cy="45" r="5.5" fill="#f7f1e3"/><circle cx="65" cy="45" r="5.5" fill="#f7f1e3"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#f7f1e3" stroke-width="4.5" stroke-linecap="round"/></svg>
-<svg aria-hidden="true" width="216" height="216" viewBox="-4 -4 108 108" style="position:absolute;left:1572px;top:687px"><circle cx="50" cy="50" r="50" fill="#ffb2e4"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
-</section>
-</div>
 <div class="page on-lime">
 <section id="mass" class="on-lime" lang="ru">
 <p class="pill">Поворот года</p>
@@ -227,18 +223,6 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 <div class="card c-ink small" style="left:972px;top:736px;width:820px;height:204px;"><h3>Хит декабря</h3><p>Вышли автостратегии</p></div>
 <svg aria-hidden="true" width="177.1" height="177.1" viewBox="-4 -4 108 108" style="position:absolute;left:1376.4px;top:109.4px"><path d="M50 -4 L60.9 9.4 L77 3.2 L79.7 20.3 L96.8 23 L90.6 39.1 L104 50 L90.6 60.9 L96.8 77 L79.7 79.7 L77 96.8 L60.9 90.6 L50 104 L39.1 90.6 L23 96.8 L20.3 79.7 L3.2 77 L9.4 60.9 L-4 50 L9.4 39.1 L3.2 23 L20.3 20.3 L23 3.2 L39.1 9.4 Z" fill="#ff6038"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
 <svg aria-hidden="true" width="177.1" height="177.1" viewBox="-4 -4 108 108" style="position:absolute;left:1568.4px;top:109.4px"><circle cx="50" cy="50" r="50" fill="#2a36f5"/><circle cx="35" cy="45" r="5.5" fill="#f7f1e3"/><circle cx="65" cy="45" r="5.5" fill="#f7f1e3"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#f7f1e3" stroke-width="4.5" stroke-linecap="round"/></svg>
-</section>
-</div>
-<div class="page on-blue">
-<section id="paradox" class="on-blue" lang="ru">
-<p class="pill">Парадокс года</p>
-<h2 class="title" style="top:230px;width:960px">«Пятиминутка»<br>длится</h2>
-<p class="huge num13" style="left:116px;top:428.8px;width:480px;color:#c9ff3b">15</p>
-<div class="roll13" aria-hidden="true" data-alt="decorative"><p class="huge roll13-strip">5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br><span style="color:#c9ff3b">15</span></p></div>
-<p class="disp" style="left:610px;top:648.9px;width:400px;font-size:72px;line-height:80px;">минут</p>
-<p class="text" style="left:128px;top:825.1px;width:960px;">Мы подготовили показ на топовых местах. «Пятиминутки» и интеграция с DSP ждут раскатки.</p>
-<svg aria-label="Циферблат, на котором отмечены 15 минут" width="660" height="660" viewBox="0 0 660 660" style="position:absolute;left:1132px;top:210px"><circle cx="330" cy="330" r="330" fill="#f7f1e3"/><path d="M330 195 A135 135 0 0 1 465 330" fill="none" stroke="#ff2f2f" stroke-width="270" stroke-dasharray="212.06 212.06" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="141.37;141.37;0;0" keyTimes="0;0.435;0.894;1" dur="3.4s"/></path><g opacity="1"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.788;0.908;1" dur="3.4s"/><path d="M330 195 A135 135 0 0 1 465 330" fill="none" stroke="#c9ff3b" stroke-width="270" stroke-dasharray="212.06 212.06" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="141.37;141.37;0;0" keyTimes="0;0.435;0.894;1" dur="3.4s"/></path></g><g fill="none" stroke="#14110f" stroke-width="10" stroke-linecap="round"><path d="M330.0 30.0 L330.0 60.0"/><path d="M480.0 70.2 L465.0 96.2"/><path d="M589.8 180.0 L563.8 195.0"/><path d="M630.0 330.0 L600.0 330.0"/><path d="M589.8 480.0 L563.8 465.0"/><path d="M480.0 589.8 L465.0 563.8"/><path d="M330.0 630.0 L330.0 600.0"/><path d="M180.0 589.8 L195.0 563.8"/><path d="M70.2 480.0 L96.2 465.0"/><path d="M30.0 330.0 L60.0 330.0"/><path d="M70.2 180.0 L96.2 195.0"/><path d="M180.0 70.2 L195.0 96.2"/></g><path d="M330 90 L330 330" fill="none" stroke="#14110f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><g><animateTransform attributeName="transform" type="rotate" values="-60 330 330;-60 330 330;0 330 330;0 330 330" keyTimes="0;0.435;0.894;1" dur="3.4s"/><path d="M330 330 L560 330" fill="none" stroke="#14110f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-<svg aria-hidden="true" width="233.3" height="233.3" viewBox="-4 -4 108 108" style="position:absolute;left:1567.4px;top:707.4px"><path d="M50 -4 L60.9 9.4 L77 3.2 L79.7 20.3 L96.8 23 L90.6 39.1 L104 50 L90.6 60.9 L96.8 77 L79.7 79.7 L77 96.8 L60.9 90.6 L50 104 L39.1 90.6 L23 96.8 L20.3 79.7 L3.2 77 L9.4 60.9 L-4 50 L9.4 39.1 L3.2 23 L20.3 20.3 L23 3.2 L39.1 9.4 Z" fill="#ff6038"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><g opacity="1"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.16;0.34;0.6;0.78;1" dur="2.2s" begin="3.2s" repeatCount="indefinite"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.16;0.34;0.6;0.78;1" dur="2.2s" begin="3.2s" repeatCount="indefinite"/><path d="M58 46.5 C61.5 41.5 68.5 41.5 72 46.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></g><g opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.788;0.908;1" dur="3.4s"/><circle cx="50" cy="67.5" r="7" fill="#14110f"/></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.788;0.908;1" dur="3.4s"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></g></svg>
 </section>
 </div>
 <div class="page on-cream">
@@ -309,19 +293,6 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 <p class="note" style="left:128px;top:923.4px;width:1664px;">Инструменты тоже сменились: начинали год с Cursor, к ноябрю на сцену вышел Claude</p>
 </section>
 </div>
-<div class="page on-blue">
-<section id="friday" class="on-blue" lang="ru">
-<p class="pill">Ритм жизни</p>
-<h2 class="title">Пятница — день результатов</h2>
-<div style="position:absolute;left:128px;top:400px;width:1140px;height:320px;box-sizing:border-box;border-radius:40px;background:#c9ff3b;color:#14110f;display:flex;align-items:center;justify-content:center;gap:64px"><p style="font-family:'Unbounded', Verdana, sans-serif;font-size:200px;line-height:220px;font-weight:800;white-space:nowrap">70%</p><svg aria-hidden="true" width="216" height="216" viewBox="-4 -4 108 108" style="width:216px;height:216px"><rect width="100" height="100" rx="15" fill="#ff6038"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg></div>
-<div style="position:absolute;left:1284px;top:400px;width:260px;height:320px;box-sizing:border-box;border-radius:40px;background:#ffb2e4;color:#14110f;display:flex;align-items:center;justify-content:center;gap:64px"><p style="font-family:'Unbounded', Verdana, sans-serif;font-size:64px;line-height:70px;font-weight:800;white-space:nowrap">16%</p></div>
-<div style="position:absolute;left:1560px;top:400px;width:232px;height:320px;box-sizing:border-box;border-radius:40px;background:#f7f1e3;color:#14110f;display:flex;align-items:center;justify-content:center;gap:64px"><p style="font-family:'Unbounded', Verdana, sans-serif;font-size:64px;line-height:70px;font-weight:800;white-space:nowrap">14%</p></div>
-<p class="text" style="left:128px;top:743.9px;width:600px;font-size:32px;line-height:42px;font-weight:600">Пятница</p>
-<p class="text" style="left:1284px;top:743.9px;width:260px;font-size:32px;line-height:42px;font-weight:600">Понедельник</p>
-<p class="text" style="left:1560px;top:743.9px;width:232px;font-size:32px;line-height:42px;font-weight:600">Другие дни</p>
-<p class="text" style="left:128px;top:869.1px;width:1664px;">В эти дни мы подводим итоги недели. За год — 53 выпуска</p>
-</section>
-</div>
 <div class="page on-ink">
 <section id="night" class="on-ink" lang="ru">
 <p class="pill">Ночная смена</p>
@@ -330,19 +301,6 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 <p class="disp" style="left:128px;top:739.9px;width:1664px;font-size:40px;line-height:50px;font-weight:800;letter-spacing:-1.4px">Воскресенье, 15 февраля: подводим итоги недели</p>
 <p class="text" style="left:128px;top:839.1px;width:1664px;">Пятничный рекорд: 4 декабря, 22:55. В 2027-м хотим раньше</p>
 <svg aria-hidden="true" width="302.4" height="302.4" viewBox="-4 -4 108 108" style="position:absolute;left:1470.8px;top:108.8px"><circle cx="50" cy="50" r="50" fill="#ffb2e4"/><path d="M28.5 45 H41.5 M58.5 45 H71.5 M40 69 C46.7 64.3 53.3 64.3 60 69" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
-</section>
-</div>
-<div class="page on-lime">
-<section id="workload" class="on-lime" lang="ru">
-<p class="pill">Из чего состоял год</p>
-<h2 class="title">Чем мы были заняты</h2>
-<p class="bar-name" style="top:373px">Макеты</p><div class="bar" style="top:362px;width:860px;background:#14110f"></div><p class="bar-num" style="left:1358px;top:373px">≈1000</p>
-<p class="bar-name" style="top:479px">Задачи</p><div class="bar" style="top:468px;width:784px;background:#14110f"></div><p class="bar-num" style="left:1282px;top:479px">912</p>
-<p class="bar-name" style="top:585px">Ревью</p><div class="bar" style="top:574px;width:516px;background:#14110f"></div><p class="bar-num" style="left:1014px;top:585px">≈600</p>
-<p class="bar-name" style="top:694px" id="e14-brbrmk">Влёты</p><div class="bar" style="width:42px;background:#ff6038;border-radius:21px;top:683px" id="e15-brbrmk"></div><p class="bar-num" style="left:540px;top:694px" id="e16-brbrmk">49</p>
-<svg aria-hidden="true" width="194.4" height="194.4" viewBox="-4 -4 108 108" style="position:absolute;left:1432.8px;top:682.8px" id="e17-brbrmk"><circle cx="50" cy="50" r="50" fill="#ff6038"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
-<svg aria-hidden="true" width="172.8" height="172.8" viewBox="-4 -4 108 108" style="position:absolute;left:1613.6px;top:693.6px" id="e18-brbrmk"><path d="M50 -4 L60.9 9.4 L77 3.2 L79.7 20.3 L96.8 23 L90.6 39.1 L104 50 L90.6 60.9 L96.8 77 L79.7 79.7 L77 96.8 L60.9 90.6 L50 104 L39.1 90.6 L23 96.8 L20.3 79.7 L3.2 77 L9.4 60.9 L-4 50 L9.4 39.1 L3.2 23 L20.3 20.3 L23 3.2 L39.1 9.4 Z" fill="#ffb2e4"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><circle cx="50" cy="67.5" r="7" fill="#14110f"/></svg>
-<p class="note" style="left:128px;top:905.4px;width:1664px;" id="e19-brbrmk">Сколько раз это прозвучало в наших итогах недели. Подсчёт примерный.</p>
 </section>
 </div>
 <div class="page on-orange">
@@ -383,7 +341,7 @@ section { position:relative; width:1920px; height:1080px; left:50%; top:50%; mar
 <div class="deed c-lime" style="left:128px;top:310px;width:538px;height:290px"><p class="verb">Сблизили</p><h3>Кабинеты</h3></div>
 <div class="deed c-pink" style="left:691px;top:310px;width:538px;height:290px"><p class="verb">Упростили</p><h3>1 НМ = 1 РК</h3></div>
 <div class="deed c-orange" style="left:1253px;top:310px;width:538px;height:290px"><p class="verb">Пережили</p><h3>«Влёты»</h3></div>
-<div class="deed c-cream" style="left:128px;top:624px;width:538px;height:290px"><p class="verb">Подготовили</p><h3>«Пятиминутку»</h3></div>
+<div class="deed c-cream" style="left:128px;top:624px;width:538px;height:290px"><p class="verb">Подготовили</p><h3>«Пятиминутку», которая 15&#160;минут</h3></div>
 <div class="deed c-pink" style="left:691px;top:624px;width:538px;height:290px"><p class="verb">Освоили</p><h3>RITM</h3></div>
 <div class="deed c-lime" style="left:1253px;top:624px;width:538px;height:290px"><p class="verb">Запустили</p><h3>Автостратегии</h3></div>
 <svg aria-hidden="true" width="104" height="104" viewBox="-4 -4 108 108" style="position:absolute;left:1204px;top:134px"><circle cx="50" cy="50" r="50" fill="#c9ff3b"/><circle cx="35" cy="45" r="5.5" fill="#14110f"/><circle cx="65" cy="45" r="5.5" fill="#14110f"/><path d="M36 61.5 C45.3 71.5 54.7 71.5 64 61.5" fill="none" stroke="#14110f" stroke-width="4.5" stroke-linecap="round"/></svg>
